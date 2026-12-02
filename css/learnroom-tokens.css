@@ -1,5 +1,5 @@
 /* ============================================================
-   2TORS.NG — Design System Tokens v2
+   Learnroom — Design System Tokens v2
    Bright, child-friendly, Nigeria-first tutoring platform
    Palette: Yellow · Orange · Teal · Magenta
    ============================================================ */
@@ -9,19 +9,19 @@
 :root {
   /* ── Core Brand Palette ── */
   --tt-yellow:        #FFD600;   /* Bright Yellow  — joy, warmth, attention */
-  --tt-yellow-dark:   #F9A800;   /* Yellow hover / active */
+  --tt-yellow-dark:   #805300;   /* Accessible yellow text and hover */
   --tt-yellow-soft:   #FFF8DC;   /* Yellow tint for backgrounds */
 
-  --tt-orange:        #FF6B35;   /* Bright Orange  — energy, interaction */
-  --tt-orange-dark:   #E85520;   /* Orange hover */
+  --tt-orange:        #B9471E;   /* Accessible orange accent */
+  --tt-orange-dark:   #963915;   /* Orange hover */
   --tt-orange-soft:   #FFF0EB;   /* Orange tint */
 
-  --tt-teal:          #00BFA5;   /* Teal / Turquoise — creative, calm focus */
-  --tt-teal-dark:     #00897B;   /* Teal hover */
-  --tt-teal-soft:     #E0F5F3;   /* Teal tint */
+  --tt-teal:          #117A57;   /* Teal / Turquoise — accessible brand accent */
+  --tt-teal-dark:     #0F6046;   /* Teal hover */
+  --tt-teal-soft:     #E9F5EF;   /* Teal tint */
 
-  --tt-magenta:       #E91E8C;   /* Magenta / Pink — whimsical, expressive */
-  --tt-magenta-dark:  #C2177A;   /* Magenta hover */
+  --tt-magenta:       #B81769;   /* Accessible magenta accent */
+  --tt-magenta-dark:  #911452;   /* Magenta hover */
   --tt-magenta-soft:  #FCE4F4;   /* Magenta tint */
 
   /* ── Semantic Role Colours ── */
@@ -44,26 +44,27 @@
   --tt-school:        #4A90E2;             /* School (calm blue) */
 
   /* ── Status Colours ── */
-  --tt-success:       #00C853;
+  --tt-success:       #16733B;
   --tt-success-soft:  #E8F5E9;
   --tt-warning:       var(--tt-yellow-dark);
   --tt-warning-soft:  var(--tt-yellow-soft);
-  --tt-danger:        #FF3D57;
+  --tt-danger:        #B42332;
   --tt-danger-soft:   #FFEBEE;
-  --tt-info:          #00B0FF;
+  --tt-info:          #075985;
   --tt-info-soft:     #E3F2FD;
 
   /* ── Neutrals ── */
   --tt-white:         #FFFFFF;
-  --tt-bg:            #FAFBFF;        /* Page background (very faint blue-white) */
-  --tt-bg-soft:       #F4F6FF;        /* Cards, sections */
-  --tt-bg-dark:       #1C1E2E;        /* Dark sidebar / footer */
-  --tt-text:          #1A1D2E;        /* Primary text */
-  --tt-text-2:        #3D4066;        /* Secondary text */
-  --tt-muted:         #6B7280;        /* Muted / placeholder */
-  --tt-faint:         #9CA3AF;        /* Very muted */
-  --tt-border:        #E5E7F0;        /* Borders */
-  --tt-border-soft:   #F0F1F8;        /* Soft borders */
+  --tt-bg:            #F5F8F6;        /* Soft green-white page canvas */
+  --tt-bg-soft:       #EDF3EF;        /* Cards, sections */
+  --tt-bg-dark:      #123C32;        /* Deep green sidebar / footer */
+  --tt-text:          #17231F;        /* Primary text */
+  --tt-text-2:        #394941;        /* Secondary text */
+  --tt-muted:         #58665F;        /* Muted / placeholder */
+  --tt-faint:         #5E6B64;        /* Subtle text that remains readable */
+  --tt-border:        #DDE7E2;        /* Borders */
+  --tt-border-soft:   #E2E9E5;        /* Soft borders */
+  --tt-control-border:#7F8E86;        /* Form fields on light surfaces */
 
   /* ── Typography ── */
   --tt-font-head:     'Poppins', 'Nunito', sans-serif;
@@ -257,7 +258,7 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .tt-btn-yellow:hover {
   background: var(--tt-yellow-dark);
-  color: var(--tt-text);
+  color: #fff;
   transform: translateY(-2px);
 }
 .tt-btn-magenta {
@@ -401,7 +402,7 @@ img { max-width: 100%; height: auto; display: block; }
   font-size: var(--tt-text-sm);
   color: var(--tt-text);
   background: var(--tt-white);
-  border: 2px solid var(--tt-border);
+  border: 2px solid var(--tt-control-border);
   border-radius: var(--tt-radius);
   transition: var(--tt-transition);
   outline: none;
