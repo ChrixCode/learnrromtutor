@@ -1,5 +1,5 @@
-﻿/* ============================================================
-   2tors.ng ECOSYSTEM STORE EXTENSION (Phase 0)
+/* ============================================================
+   Learnroom ECOSYSTEM STORE EXTENSION (Phase 0)
    Extends APP.Store (lrt-cms.js) with the §17 data model:
    profiles, skillProfiles, objectives, masteryStates,
    modules, lessons, activities, questions, assignments,

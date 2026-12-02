@@ -1,5 +1,5 @@
-﻿/* ============================================================
-   2tors.ng LEARNER — MVP 1 learner experience (Step 5/6)
+/* ============================================================
+   Learnroom LEARNER — MVP 1 learner experience (Step 5/6)
    Onboarding (profile) → diagnostic → skill profile →
    learning map → AI Tutor practice → mastery → parent summary
    → human escalation. Diagnoses → practices → evidences

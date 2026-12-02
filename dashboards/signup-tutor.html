@@ -1,9 +1,9 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
      <meta charset="UTF-8">
      <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-     <title>Register as a Tutor — 2tors.ng</title>
+     <title>Register as a Tutor — Learnroom</title>
      <link rel="stylesheet" href="assets/css/bootstrap.min.css">
      <link rel="stylesheet" href="../css/font-awesome.min.css">
      <link rel="stylesheet" href="../css/learnroom-tokens.css">
@@ -30,7 +30,7 @@
           .form-step{display:none;}
           .form-step.show{display:block;}
           .tt-label{display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.7px;color:var(--tt-text-2);margin-bottom:6px;}
-          .form-control{border:2px solid var(--tt-border)!important;border-radius:var(--tt-radius)!important;height:48px;font-family:var(--tt-font-body)!important;font-size:14px!important;transition:var(--tt-transition)!important;box-shadow:none!important;}
+          .form-control{border:2px solid var(--tt-control-border)!important;border-radius:var(--tt-radius)!important;height:48px;font-family:var(--tt-font-body)!important;font-size:14px!important;transition:var(--tt-transition)!important;box-shadow:none!important;}
           .form-control:focus{border-color:var(--tt-teal)!important;box-shadow:0 0 0 3px rgba(0,191,165,.12)!important;}
           textarea.form-control{height:auto;}
           .nav-btns{display:flex;justify-content:space-between;align-items:center;margin-top:28px;padding-top:20px;border-top:1px solid var(--tt-border-soft);}
@@ -50,7 +50,7 @@
 </head>
 <body>
 <div class="tutor-signup-wrap">
-     <div class="signup-logo"><a href="../index.html">2tors<span>.ng</span></a></div>
+     <div class="signup-logo"><a href="../index.html">Learnroom<span>.ng</span></a></div>
 
      <!-- STEP INDICATOR -->
      <div class="step-nav" id="step-nav">
@@ -126,7 +126,7 @@
                <div class="form-group"><label class="tt-label">Service Areas (for home visits)</label><input type="text" class="form-control" placeholder="e.g. Victoria Island, Lekki, Ajah, Surulere (Lagos)"></div>
                <div class="form-group"><label class="tt-label">Session Duration</label><select class="form-control"><option>60 minutes</option><option selected>90 minutes</option><option>120 minutes</option></select></div>
                <div class="nav-btns">
-                    <button class="btn-back" onclick="gotoStep(1)">&larr; Back</button>
+                    <button class="btn-back" type="button" onclick="window.history.back()">&larr; Back</button>
                     <button class="btn-next" onclick="gotoStep(3)">Next: Documents &rarr;</button>
                </div>
           </div>
@@ -143,7 +143,7 @@
                     <div class="doc-upload"><i class="fa fa-graduation-cap"></i><p>Upload your degree, diploma or professional certification</p><p style="font-size:11px;margin-top:6px;color:var(--tt-faint);">JPG, PNG or PDF · Max 5MB</p><input type="file" accept=".jpg,.jpeg,.png,.pdf" style="display:none;"></div>
                </div>
                <div class="form-group"><label class="tt-label">Brief Statement (optional)</label><textarea class="form-control" rows="3" placeholder="Anything else the review team should know about your qualifications or experience?"></textarea></div>
-               <div class="form-group"><label style="display:flex;align-items:flex-start;gap:8px;font-size:13px;font-weight:600;cursor:pointer;"><input type="checkbox" required style="accent-color:var(--tt-teal);width:16px;height:16px;margin-top:2px;"> I confirm that all documents uploaded are genuine and I authorise 2tors.ng to verify them as part of the tutor registration process.</label></div>
+               <div class="form-group"><label style="display:flex;align-items:flex-start;gap:8px;font-size:13px;font-weight:600;cursor:pointer;"><input type="checkbox" required style="accent-color:var(--tt-teal);width:16px;height:16px;margin-top:2px;"> I confirm that all documents uploaded are genuine and I authorise Learnroom to verify them as part of the tutor registration process.</label></div>
                <div class="nav-btns">
                     <button class="btn-back" onclick="gotoStep(2)">&larr; Back</button>
                     <button class="btn-next" onclick="submitApplication()" style="background:var(--tt-orange);"><i class="fa fa-send"></i> Submit Application</button>
@@ -159,7 +159,7 @@
           </div>
 
      </div>
-     <div style="text-align:center;margin-top:20px;"><p style="font-size:12px;color:var(--tt-faint);">&copy; 2026 2tors.ng. All rights reserved. | <a href="../privacy-policy.html" style="color:var(--tt-teal);">Privacy Policy</a></p></div>
+     <div style="text-align:center;margin-top:20px;"><p style="font-size:12px;color:var(--tt-faint);">&copy; 2026 Learnroom. All rights reserved. | <a href="../privacy-policy.html" style="color:var(--tt-teal);">Privacy Policy</a></p></div>
 </div>
 
 <script src="../js/jquery.js"></script>

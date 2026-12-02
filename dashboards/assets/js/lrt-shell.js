@@ -1,5 +1,5 @@
 /* ============================================================
-   2TORS.NG — SHARED DASHBOARD SHELL
+   Learnroom — SHARED DASHBOARD SHELL
    4-Role Platform: Administrator | Tutor | Parent | Student
    No school role. Schools are managed by admin internally.
    ============================================================ */
@@ -17,8 +17,10 @@
       { href: '#section-booking',       icon: 'la la-search',            label: 'Find & Book a Tutor' },
       { href: '#section-bookings',      icon: 'la la-calendar',          label: 'Booking History' },
       { href: '#section-sessions',      icon: 'la la-video-camera',      label: 'Upcoming Sessions' },
+      { href: '#section-feedback',      icon: 'la la-commenting',        label: 'Feedback & Monitoring' },
       { href: '#section-reports',       icon: 'la la-file-text',         label: 'Progress Reports',   badge: '2', badgeClass: 'badge-success' },
       { href: '#section-assignments',   icon: 'la la-tasks',             label: 'Assignments',        badge: '1', badgeClass: 'badge-danger' },
+      { href: '#section-library',       icon: 'la la-book',              label: 'Learning Library' },
       { href: '#section-guardians',     icon: 'la la-users',             label: 'Guardians & Access' },
       { href: '#section-notifications', icon: 'la la-bell',              label: 'Notifications',      badge: '3' },
       { href: '#section-messages',      icon: 'la la-envelope',          label: 'Messages' },
@@ -34,9 +36,11 @@
       { href: '#section-availability',  icon: 'la la-calendar',          label: 'Availability' },
       { href: '#section-approval',      icon: 'la la-check-circle',      label: 'Booking Requests',   badge: '4', badgeClass: 'badge-danger' },
       { href: '#section-schedule',      icon: 'la la-clock-o',           label: 'Session Schedule' },
+      { href: '#section-feedback',      icon: 'la la-commenting',        label: 'Session Feedback' },
       { href: '#section-students',      icon: 'la la-users',             label: 'My Students' },
       { href: '#section-assignments',   icon: 'la la-file-text',         label: 'Assignments' },
       { href: '#section-reports',       icon: 'la la-bar-chart',         label: 'Progress Reports' },
+      { href: '#section-books',         icon: 'la la-book',              label: 'My Books' },
       { href: '#section-earnings',      icon: 'la la-money',             label: 'Earnings & Payouts' },
       { href: '#section-notifications', icon: 'la la-bell',              label: 'Notifications' },
       { href: '#section-messages',      icon: 'la la-envelope',          label: 'Messages' },
@@ -47,6 +51,7 @@
     student: [
       { href: '#section-dashboard',     icon: 'la la-home',              label: 'My Dashboard' },
       { href: '#section-sessions',      icon: 'la la-calendar',          label: 'Upcoming Lessons' },
+      { href: '#section-feedback',      icon: 'la la-commenting',        label: 'Session Feedback' },
       { href: '#section-assignments',   icon: 'la la-tasks',             label: 'Assignments',        badge: '2', badgeClass: 'badge-danger' },
       { href: '#section-reports',       icon: 'la la-bar-chart',         label: 'My Progress' },
       { href: '#section-subjects',      icon: 'la la-book',              label: 'My Subjects' },
@@ -76,13 +81,17 @@
       var items = LR.nav[role];
       var $ul = $('ul.nav[data-lr-nav="' + role + '"]');
       if (!items || !$ul.length) return false;
+      var currentHash = window.location.hash;
+      var activeHref = items.some(function (item) { return item.href === currentHash; })
+        ? currentHash
+        : items[0].href;
       $ul.empty();
       items.forEach(function (it, idx) {
         var href = it.href;
         var badge = it.badge
           ? '<span class="badge ' + (it.badgeClass || 'badge-count') + '">' + it.badge + '</span>'
           : '';
-        var liClass = 'nav-item' + (idx === 0 ? ' active' : '');
+        var liClass = 'nav-item' + (href === activeHref ? ' active' : '');
         $ul.append(
           '<li class="' + liClass + '">' +
             '<a href="' + href + '">' +

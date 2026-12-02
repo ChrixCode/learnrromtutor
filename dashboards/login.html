@@ -1,10 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
      <meta charset="UTF-8">
      <meta http-equiv="X-UA-Compatible" content="IE=Edge">
      <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-     <title>Sign In — 2tors.ng</title>
+     <title>Sign In — Learnroom</title>
      <link rel="stylesheet" href="assets/css/bootstrap.min.css">
      <link rel="stylesheet" href="../css/font-awesome.min.css">
      <link rel="stylesheet" href="../css/learnroom-tokens.css">
@@ -35,7 +35,7 @@
           /* ── Right brand panel ── */
           .auth-panel-right {
                flex: 1;
-               background: linear-gradient(135deg, #1C1E2E 0%, #0d2d3f 50%, #1a3a2a 100%);
+               background: linear-gradient(135deg, #123c32 0%, #0d2d26 50%, #1a3a2a 100%);
                display: flex;
                flex-direction: column;
                align-items: center;
@@ -98,7 +98,7 @@
 
           /* ── Form ── */
           .auth-label { display: block; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .8px; color: var(--tt-text-2); margin-bottom: 6px; }
-          .auth-input { width: 100%; height: 50px; padding: 0 16px; border: 2px solid var(--tt-border); border-radius: var(--tt-radius); font-family: var(--tt-font-body); font-size: 14px; color: var(--tt-text); background: var(--tt-white); transition: var(--tt-transition); outline: none; margin-bottom: 18px; display: block; }
+          .auth-input { width: 100%; height: 50px; padding: 0 16px; border: 2px solid var(--tt-control-border); border-radius: var(--tt-radius); font-family: var(--tt-font-body); font-size: 14px; color: var(--tt-text); background: var(--tt-white); transition: var(--tt-transition); outline: none; margin-bottom: 18px; display: block; }
           .auth-input:focus { border-color: var(--tt-teal); box-shadow: 0 0 0 3px rgba(0,191,165,.12); }
           .auth-input::placeholder { color: var(--tt-faint); }
 
@@ -118,12 +118,15 @@
           .auth-right-content { position: relative; z-index: 2; text-align: center; max-width: 480px; }
           .auth-right-brand { font-family: var(--tt-font-head); font-size: 48px; font-weight: 900; color: var(--tt-teal); margin-bottom: 8px; }
           .auth-right-brand span { color: var(--tt-orange); }
+          .auth-panel-right .auth-right-brand { color: #c8eadb; }
+          .auth-panel-right .auth-right-brand span { color: #ffd2be; }
           .auth-right-tagline { font-size: 20px; font-weight: 400; color: rgba(255,255,255,.75); line-height: 1.5; margin-bottom: 48px; }
 
           /* ── Role legend ── */
           .role-legend { text-align: left; }
           .legend-item { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 20px; }
           .legend-icon { width: 44px; height: 44px; border-radius: var(--tt-radius); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+          .auth-panel-right .legend-icon { color: #d7eee4 !important; }
           .legend-text strong { display: block; color: rgba(255,255,255,.95); font-size: 14px; font-weight: 800; margin-bottom: 2px; }
           .legend-text span { color: rgba(255,255,255,.65); font-size: 13px; }
 
@@ -138,7 +141,7 @@
 
      <!-- ===== LEFT: Form ===== -->
      <div class="auth-panel-left">
-          <a href="../index.html" class="auth-brand">2tors<span>.ng</span></a>
+          <a href="../index.html" class="auth-brand">Learnroom<span>.ng</span></a>
           <h2 class="auth-heading">Welcome back</h2>
           <p class="auth-sub">Select your role and sign in to your dashboard.</p>
 
@@ -162,14 +165,16 @@
                </div>
           </div>
 
-          <form id="login-form" action="learner.html" method="get">
+          <form id="login-form">
                <input type="hidden" name="role" id="role-hidden" value="parent">
 
                <label class="auth-label">Email Address</label>
-               <input type="email" class="auth-input" placeholder="your@email.com" required>
+               <input type="email" class="auth-input" id="login-email" name="email" placeholder="your@email.com" autocomplete="email" required>
 
                <label class="auth-label">Password</label>
-               <input type="password" class="auth-input" placeholder="Your password" required>
+               <input type="password" class="auth-input" id="login-password" name="password" placeholder="Your password" autocomplete="current-password" required>
+
+               <p id="login-error" role="alert" style="display:none;color:var(--tt-danger);font-size:13px;margin:-8px 0 16px;"></p>
 
                <div class="auth-row">
                     <label><input type="checkbox" style="accent-color:var(--tt-teal);width:15px;height:15px;"> Keep me signed in</label>
@@ -183,15 +188,15 @@
                Don't have an account? <a href="register.html">Sign up free</a>
           </div>
           <div class="auth-footer-text" style="margin-top:6px;">
-               Registering as a tutor? <a href="signup-tutor.html">Tutor registration →</a>
+               Registering as a tutor? <a href="register.html?role=tutor">Tutor registration →</a>
           </div>
-          <p style="text-align:center;font-size:11px;color:var(--tt-faint);margin-top:28px;">&copy; 2026 2tors.ng. All rights reserved.</p>
+          <p style="text-align:center;font-size:11px;color:var(--tt-faint);margin-top:28px;">&copy; 2026 Learnroom. All rights reserved.</p>
      </div>
 
      <!-- ===== RIGHT: Brand panel ===== -->
      <div class="auth-panel-right">
           <div class="auth-right-content">
-               <div class="auth-right-brand">2tors<span>.ng</span></div>
+               <div class="auth-right-brand">Learnroom<span>.ng</span></div>
                <p class="auth-right-tagline">Nigeria's trusted private tutoring platform</p>
                <div class="role-legend">
                     <div class="legend-item">
@@ -227,7 +232,7 @@
                          </div>
                          <div class="legend-text">
                               <strong>Administrator</strong>
-                              <span>Platform management — 2tors.ng team only</span>
+                              <span>Platform management — Learnroom team only</span>
                          </div>
                     </div>
                </div>
@@ -238,6 +243,7 @@
 
 <script src="../js/jquery.js"></script>
 <script src="../js/bootstrap.min.js"></script>
+<script src="../js/lrt-config.js"></script>
 <script>
 var destinations = {
      parent:  'learner.html',
@@ -256,9 +262,61 @@ function selectRole(role, el) {
      document.querySelectorAll('.role-pill').forEach(function(p) { p.classList.remove('active'); });
      el.classList.add('active');
      document.getElementById('role-hidden').value = role;
-     document.getElementById('login-form').action = destinations[role] || 'learner.html';
      document.getElementById('submit-btn').textContent = labels[role] || 'Sign In';
 }
+
+document.getElementById('login-form').addEventListener('submit', function(event) {
+     event.preventDefault();
+     var form = event.currentTarget;
+     var submit = document.getElementById('submit-btn');
+     var errorBox = document.getElementById('login-error');
+     var role = document.getElementById('role-hidden').value;
+     var apiBase = (window.LRT_API_BASE_URL || 'http://localhost:3000/api/v1').replace(/\/$/, '');
+     errorBox.style.display = 'none';
+     submit.disabled = true;
+     submit.textContent = 'Signing in…';
+
+     fetch(apiBase + '/auth/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+               email: document.getElementById('login-email').value.trim(),
+               password: document.getElementById('login-password').value
+          })
+     }).then(function(response) {
+          return response.json().then(function(result) {
+               if (!response.ok || !result.success || !result.data.user) {
+                    throw new Error(result.error && result.error.message ? result.error.message : 'Sign in failed.');
+               }
+               return result.data;
+          });
+     }).then(function(data) {
+          var expectedRoles = {
+               parent: ['LEARNER', 'PARENT'],
+               student: ['LEARNER'],
+               tutor: ['TUTOR'],
+               admin: ['ADMIN']
+          };
+          if (expectedRoles[role].indexOf(data.user.role) === -1) {
+               throw new Error('This account does not match the selected sign-in role.');
+          }
+          localStorage.setItem('lrt_access_token', data.accessToken);
+          localStorage.setItem('lrt_refresh_token', data.refreshToken);
+          localStorage.setItem('lrt_user', JSON.stringify(data.user));
+
+          var next = new URLSearchParams(window.location.search).get('next');
+          if (next === '../library.html') {
+               window.location.assign(next);
+               return;
+          }
+          window.location.assign(destinations[role] || 'learner.html');
+     }).catch(function(error) {
+          errorBox.textContent = error.message;
+          errorBox.style.display = 'block';
+          submit.disabled = false;
+          submit.textContent = labels[role] || 'Sign In';
+     });
+});
 </script>
 </body>
 </html>

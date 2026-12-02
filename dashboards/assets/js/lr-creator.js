@@ -1,5 +1,5 @@
-﻿/* ============================================================
-   2tors.ng CREATOR — MVP 2 foundations (Step 7)
+/* ============================================================
+   Learnroom CREATOR — MVP 2 foundations (Step 7)
    Draft → build (Module → Lesson) → AI-structure review →
    creator approves → submit for review → admin moderates →
    publish. Publishing NEVER activates a course directly:

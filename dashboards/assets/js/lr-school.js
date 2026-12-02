@@ -1,5 +1,5 @@
-﻿/* ============================================================
-   2tors.ng SCHOOLS — MVP 4 foundations (Step 8)
+/* ============================================================
+   Learnroom SCHOOLS — MVP 4 foundations (Step 8)
    Single-tenant preview of the school SaaS model: school
    profile → academic year → classes → roster → cohort
    analytics → audit preview. Multi-tenancy, parent portal,

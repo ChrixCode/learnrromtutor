@@ -1,5 +1,5 @@
-﻿/* ============================================================
-   2tors.ng TEACHER COPILOT — MVP 3 foundations (Step 8)
+/* ============================================================
+   Learnroom TEACHER COPILOT — MVP 3 foundations (Step 8)
    Generate → teacher edits → teacher approves → assign.
    NOTHING reaches learners without explicit approval (§15):
    drafts start as 'Draft'; only 'Approved' drafts can be
