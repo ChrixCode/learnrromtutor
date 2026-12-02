@@ -1,5 +1,5 @@
 /* ============================================================
-   2TORS.NG — window.LR namespace
+   Learnroom — window.LR namespace
    Provides analytics, auth seam, mock AI, and store seam.
    ============================================================ */
 (function (global) {

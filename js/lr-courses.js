@@ -1,5 +1,5 @@
-﻿/* ============================================================
-   2tors.ng COURSES — discovery + detail engine (Step 4)
+/* ============================================================
+   Learnroom COURSES — discovery + detail engine (Step 4)
    The Store (APP.Store / LR.services.Store) is the SINGLE source
    of truth for courses. Creator-published courses using the same
    schema automatically appear in discovery — no template change.

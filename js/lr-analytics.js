@@ -1,5 +1,5 @@
-﻿/* ============================================================
-   2tors.ng ANALYTICS — §24 readiness (Step 10)
+/* ============================================================
+   Learnroom ANALYTICS — §24 readiness (Step 10)
    1. Canonical event catalog: every LR.track call in the
       platform must use a listed event with its required
       payload fields. Unknown events / missing fields raise a

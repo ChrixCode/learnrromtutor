@@ -18,15 +18,18 @@
     }
   });
 
-  $('.home-slider').owlCarousel({
-    animateOut: 'fadeOut',
-    items:1,
-    loop:true,
-    dots:false,
-    autoplayHoverPause: false,
-    autoplay: true,
-    smartSpeed: 1000,
-  })
+  var $homeSlider = $('.home-slider');
+  if ($homeSlider.find('.item').length > 1) {
+    $homeSlider.owlCarousel({
+      animateOut: 'fadeOut',
+      items:1,
+      loop:true,
+      dots:false,
+      autoplayHoverPause: false,
+      autoplay: true,
+      smartSpeed: 1000,
+    });
+  }
 
   $('.owl-courses').owlCarousel({
     animateOut: 'fadeOut',
